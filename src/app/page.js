@@ -179,8 +179,40 @@ export default function Home() {
         <section id="highlighted-projects" className={styles.sectionMargin}>
           <h2 className={styles.sectionHeader}>Highlighted Projects</h2>
           <div className={styles.bentoGrid}>
-            {/* PROJECT 1: INFINITY ARCADE */}
+            {/* PROJECT 1: BRADFORD COMMUNITY ALLIANCE */}
             <div className={`${styles.bentoItem} ${styles.bentoProject1}`}>
+              <div className={styles.bentoImageContainer}>
+                <Image
+                  src="/bca_platform.svg"
+                  alt="Bradford Community Alliance Website and Platform"
+                  fill
+                  className={styles.bentoImage}
+                />
+              </div>
+              <div className={styles.bentoContent}>
+                <span className={styles.cardLabel}>Full Stack Web Platform</span>
+                <h3 className={styles.cardTitle}>Bradford Community Alliance</h3>
+                <p className={styles.cardDesc}>
+                  Built, run, and maintain the full stack community platform
+                  across the frontend, backend, and databases to serve local youth
+                  and venue operations. Engineered responsive interfaces for
+                  training programmes, community services, and venue bookings
+                  with reliable database management.
+                </p>
+                <div className={styles.cardTags}>
+                  <span className={styles.tag}>JavaScript</span>
+                  <span className={styles.tag}>React</span>
+                  <span className={styles.tag}>SQL</span>
+                  <span className={styles.tag}>HTML5/CSS3</span>
+                </div>
+                <span className={styles.cardLink}>
+                  Production Platform (2026 to Present)
+                </span>
+              </div>
+            </div>
+
+            {/* PROJECT 2: INFINITY ARCADE */}
+            <div className={`${styles.bentoItem} ${styles.bentoProject2}`}>
               <div className={styles.bentoImageContainer}>
                 <Image
                   src="/cs50.png"
@@ -215,10 +247,15 @@ export default function Home() {
                 </a>
               </div>
             </div>
+          </div>
+        </section>
 
-            {/* PROJECT 2: THE ENIGMA (ROBLOX) */}
-            <div className={`${styles.bentoItem} ${styles.bentoProject2}`}>
-              <div className={styles.bentoImageContainer}>
+        {/* ALL PROJECTS */}
+        <section id="all-projects" className={styles.sectionMargin}>
+          <h2 className={styles.sectionHeader}>All Projects</h2>
+          <div className={styles.grid3Col}>
+            <div className={styles.secondaryCard}>
+              <div className={styles.secondaryCardImage}>
                 <Image
                   src="/enigmaroblox.png"
                   alt="The Enigma Roblox Game"
@@ -226,16 +263,12 @@ export default function Home() {
                   className={styles.bentoImage}
                 />
               </div>
-              <div className={styles.bentoContent}>
-                <span className={styles.cardLabel}>Multiplayer Game</span>
-                <h3 className={styles.cardTitle}>The Enigma</h3>
-                <p className={styles.cardDesc}>
+              <div className={styles.secondaryCardContent}>
+                <h3 className={styles.secondaryCardTitle}>The Enigma</h3>
+                <p className={styles.secondaryCardDesc}>
                   Designed and developed a multiplayer online game on Roblox,
-                  writing over 90% of the Lua scripting from scratch.
-                  Implemented client-server networking optimisations to reduce
-                  payload sizes, resulting in low-latency multiplayer
-                  replication. Scaled to over 5,500 total visits and 1,000+
-                  monthly active users.
+                  writing over 90% of the Lua scripting from scratch. Scaled to
+                  over 5,500 total visits and 1,000+ monthly active users.
                 </p>
                 <div className={styles.cardTags}>
                   <span className={styles.tag}>Lua</span>
@@ -249,41 +282,6 @@ export default function Home() {
                 >
                   View Project →
                 </a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ALL PROJECTS */}
-        <section id="all-projects" className={styles.sectionMargin}>
-          <h2 className={styles.sectionHeader}>All Projects</h2>
-          <div className={styles.grid3Col}>
-            <div className={styles.secondaryCard}>
-              <div className={styles.secondaryCardImage}>
-                <Image
-                  src="/bca_platform.svg"
-                  alt="Bradford Community Alliance Website and Platform"
-                  fill
-                  className={styles.bentoImage}
-                />
-              </div>
-              <div className={styles.secondaryCardContent}>
-                <h3 className={styles.secondaryCardTitle}>
-                  Bradford Community Alliance
-                </h3>
-                <p className={styles.secondaryCardDesc}>
-                  Built, run, and maintain the full stack community platform
-                  across the frontend, backend, and databases for training
-                  programmes, community services, and venue bookings.
-                </p>
-                <div className={styles.cardTags}>
-                  <span className={styles.tag}>JavaScript</span>
-                  <span className={styles.tag}>React</span>
-                  <span className={styles.tag}>SQL</span>
-                </div>
-                <span className={styles.cardLink}>
-                  Production Platform (2026 to Present)
-                </span>
               </div>
             </div>
 
@@ -310,37 +308,6 @@ export default function Home() {
                 </div>
                 <a
                   href="https://ipsm.itch.io/enigma-rtc"
-                  className={styles.cardLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View Project →
-                </a>
-              </div>
-            </div>
-
-            <div className={styles.secondaryCard}>
-              <div className={styles.secondaryCardImage}>
-                <Image
-                  src="/slope.png"
-                  alt="Infinity Slope 1"
-                  fill
-                  className={styles.bentoImage}
-                />
-              </div>
-              <div className={styles.secondaryCardContent}>
-                <h3 className={styles.secondaryCardTitle}>Infinity Slope 1</h3>
-                <p className={styles.secondaryCardDesc}>
-                  A challenging 3D endless runner game featuring procedurally
-                  generated slopes, increasing speed modifiers, and smooth
-                  player controller physics.
-                </p>
-                <div className={styles.cardTags}>
-                  <span className={styles.tag}>Unity</span>
-                  <span className={styles.tag}>C#</span>
-                </div>
-                <a
-                  href="https://sketchfab.com/3d-models/infinity-slope-1-cc13f2f9c9884de6b81559380b6d1e8d"
                   className={styles.cardLink}
                   target="_blank"
                   rel="noopener noreferrer"
