@@ -261,6 +261,35 @@ export default function Home() {
             <div className={styles.secondaryCard}>
               <div className={styles.secondaryCardImage}>
                 <Image
+                  src="/bca_platform.svg"
+                  alt="Bradford Community Alliance Website and Platform"
+                  fill
+                  className={styles.bentoImage}
+                />
+              </div>
+              <div className={styles.secondaryCardContent}>
+                <h3 className={styles.secondaryCardTitle}>
+                  Bradford Community Alliance
+                </h3>
+                <p className={styles.secondaryCardDesc}>
+                  Built, run, and maintain the full stack community platform
+                  across the frontend, backend, and databases for training
+                  programmes, community services, and venue bookings.
+                </p>
+                <div className={styles.cardTags}>
+                  <span className={styles.tag}>JavaScript</span>
+                  <span className={styles.tag}>React</span>
+                  <span className={styles.tag}>SQL</span>
+                </div>
+                <span className={styles.cardLink}>
+                  Production Platform (2026 to Present)
+                </span>
+              </div>
+            </div>
+
+            <div className={styles.secondaryCard}>
+              <div className={styles.secondaryCardImage}>
+                <Image
                   src="/enigmartc.png"
                   alt="Enigma RTC"
                   fill
